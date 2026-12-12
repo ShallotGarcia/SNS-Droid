@@ -1,3 +1,11 @@
+![Edición Navidad](navidad-banner.png)
+
+## Edición Navidad
+
+Esta Navidad SNS Droid se viste de fiesta: música navideña, nieve en la biblioteca, colores nuevos y un gorro en el ícono. El emulador abre con la paleta de Navidad y se puede cambiar cuando quieras en Ajustes > Apariencia > Colores.
+
+[Descargar la edición de Navidad](https://github.com/ShallotGarcia/SNS-Droid/releases)
+
 # SNS Droid
 
 Les presento mi primer proyecto: SNS Droid, un emulador de la consola Super Nintendo Entertainment System para dispositivos Android. Reúne tus juegos en la Biblioteca y ejecútalos desde allí. También puedes guardar tus partidas para retomarlas cuando quieras.
